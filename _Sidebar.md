@@ -5,4 +5,6 @@
 * [Under Cabinet LED](https://github.com/Vasiley/Home-Assistant-Main/wiki/Led-Strips)
 ### **Presence Detection**
 * [Motion Sensors](https://github.com/Vasiley/Home-Assistant-Main/wiki/Motion-Sensors)
+### **Switches**
+
  

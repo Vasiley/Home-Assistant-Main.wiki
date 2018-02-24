@@ -13,5 +13,5 @@ _**Thats when this journey started and has not ended**_.
   So I found Home Assistant and the community and have not looked back
 
 So in this rest of this wiki I will try to guide you through my devices/platforms that i use and why.
-I use packages and files are generally by room, device, or purpose. I will split up rooms when the code gets too long. For example My Blinds are automated but they are in one package instead of each room. Just to make it more readable
+I use a type of configuration called [Packages](https://home-assistant.io/docs/configuration/packages/) and files are generally by room, device, or purpose. I will split up rooms when the code gets too long. For example My Blinds are automated but they are in one package instead of each room. Just to make it more readable
 

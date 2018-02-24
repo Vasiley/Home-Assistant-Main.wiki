@@ -2,7 +2,7 @@
 
 My Journey started with the wife out shopping and she thought it would be nice to have colored bulbs in the living room!
 
-So _**Phillips Hue bridge**_ and three colored bulbs are layed on in table!
+So a _**Phillips Hue bridge**_ and _**three colored bulbs**_ where brought home.
 
  Well that was ok since we mostly left the table lamps on most of the time and she would activate the built in hue scenes once and a while but then she started buying white ambiance bulbs and motion sensors from Hue. 
 

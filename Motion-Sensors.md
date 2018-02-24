@@ -19,3 +19,4 @@ As you browse my config you can see where I average the temps to know the house 
 ![Motion](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/motion.PNG)
 ![Battery](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/battery.PNG)
 ![Temp](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/temp.PNG)
+![Lux](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/Lux.PNG)

@@ -1,6 +1,6 @@
 _**Phillips Hue Motion Sensors**_
 
-These do not have native support in Home Assistant but you can use the [Binary Rest Sensor](https://home-assistant.io/components/binary_sensor.rest/) to expose these. 
+These do not have native support in Home Assistant but you can use the [Binary Rest Sensor](https://home-assistant.io/components/binary_sensor.rest/) to expose the motion and just a [Rest Sensor](https://home-assistant.io/components/sensor.rest/) for the rest.
 The Resource would be your hueip/api/userid/sensor# from the hue.
 You can get this following these directions [Hue Developor](https://developers.meethue.com/documentation/getting-started)
 

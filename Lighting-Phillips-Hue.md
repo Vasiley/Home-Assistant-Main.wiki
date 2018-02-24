@@ -3,7 +3,7 @@ I cant say enough for the reliability of these lights and the ease of configurat
 
 _**Bridge**_
 
-Adding to Home Assistant is a simple as following this platform setup [Hue Bridge](https://home-assistant.io/components/hue/)
+ Adding to Home Assistant is a simple as following this platform setup [Hue Bridge](https://home-assistant.io/components/hue/) and restart your HA and the lights will be added using the names from the Hue app.
 
 And for a real life example look in my [Configuration](https://github.com/Vasiley/Home-Assistant-Main/blob/master/configuration.yaml)
 
@@ -13,6 +13,8 @@ _**Bulbs**_
 3. White 
 
 They have several different types of lights that i dont use for example Hue Bloom and Led strips (which I have diy'ed my own)
+
+![Lights](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/Lights.PNG)
 
 
 

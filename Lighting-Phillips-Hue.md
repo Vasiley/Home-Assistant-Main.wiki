@@ -3,7 +3,7 @@ I cant say enough for the reliability of these lights and the ease of configurat
 
 _**Bridge**_
 
-Adding to Home Assistant is a simple as following this [Hue Birdge](https://home-assistant.io/components/hue/)
+Adding to Home Assistant is a simple as following this platform setup [Hue Bridge](https://home-assistant.io/components/hue/)
 
 And for a real life example look in my [Configuration](https://github.com/Vasiley/Home-Assistant-Main/blob/master/configuration.yaml)
 

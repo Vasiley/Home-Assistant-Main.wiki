@@ -5,7 +5,7 @@ _**Bridge**_
 
 Adding to Home Assistant is a simple as following this [Hue Birdge](https://home-assistant.io/components/hue/)
 
-And for a real life example look in my configuration.yaml
+And for a real life example look in my [Configuration](https://github.com/Vasiley/Home-Assistant-Main/blob/master/configuration.yaml)
 
 _**Bulbs**_
 1. Color

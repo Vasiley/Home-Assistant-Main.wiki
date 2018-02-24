@@ -8,7 +8,7 @@ So a _**Phillips Hue bridge**_ and _**three colored bulbs**_ where brought home.
 
 _**Thats when this journey started and has not ended**_. 
   
-  Those three lights have grown into a number I don't care to count as you can see in a screenshot in the Lights section
+   Those three lights have grown into a number I don't care to count as you can see in a screenshot in the Lights section
 
   The first problem was I didn't like the static times they would change from a _"bright white"_ to _"yellow"_ in the hue app and they never fit the mode the house was in. What i mean by this I wake up alot earlier than my wife and and only certain lights should come on and the brightness and transition time should be different. So we bought a alexa dot and thought that would solve the problem of picking up the phone. But we where not happy. The house was not smart it just did what we told it too thru alexa.
 

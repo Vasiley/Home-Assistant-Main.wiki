@@ -10,6 +10,7 @@ The Motion sensor have several values that you can get.
 1. Lux (Light Value in a room)
 2. Temp
 3. Motion
+4. Battery Level
 
 Each one of these have a separate sensor number in your hue api
 

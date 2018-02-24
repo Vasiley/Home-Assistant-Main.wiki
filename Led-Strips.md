@@ -7,4 +7,3 @@ I put them in channels that you can find on amazon.
 
 ![led](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/Kitchen%20leds.PNG)
 ![effects](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/led_effects.PNG)
-![white](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/IMG_0792.MOV)

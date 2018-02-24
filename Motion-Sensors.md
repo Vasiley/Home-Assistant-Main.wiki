@@ -15,3 +15,7 @@ The Motion sensor have several values that you can get.
 Each one of these have a separate sensor number in your hue api
 
 As you browse my config you can see where I average the temps to know the house temps. I use the lux values in automations to know where a light should come on. And of course motion to turn on the light
+
+![Motion](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/motion.PNG)
+![Battery](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/battery.PNG)
+![Temp](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/temp.PNG)

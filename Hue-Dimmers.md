@@ -3,7 +3,7 @@ _**Hue Dimmer Switches**_
   These can added to your home assistant by using the [Rest Sensor](https://home-assistant.io/components/sensor.rest/).
 The Resource would be your hueip/api/userid/sensor# from the hue.
 You can get this following these directions [Hue Developor](https://developers.meethue.com/documentation/getting-started)
-Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/sensor.template/). You can see this in action in my [Master Bath Package](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/master_bathroom.yaml)
+Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/sensor.template/). I have gotten last updated, last button push and battery level with the templates. You can see this in action in my [Master Bath Package](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/master_bathroom.yaml)
 
   I have several Hue dimmer switches that are used for varying purposes. 
 

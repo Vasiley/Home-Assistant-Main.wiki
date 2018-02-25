@@ -38,3 +38,13 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
          A. Opens Blinds
          B. Resets automations so that lights will act on motion again
          C. Turns off Bathroom Lights
+
+3. **Kitchen Counter**
+
+     _On Button_ ....      Opens Kitchen Blinds 
+                           
+     _Dim Up Button_  .... Turns on Kitchen undercabinet leds that match the House Mode
+         
+     _Dim Down Button_  ... Turns off Kitchen undercabinet leds
+
+     _Off Button_   .....    Closes Kitchen Blinds

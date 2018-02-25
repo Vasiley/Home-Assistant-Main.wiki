@@ -42,20 +42,17 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
 
 3. **Kitchen Counter**
 
-     _On Button_ ....      Opens Kitchen Blinds                            
-     _Dim Up Button_  .... Turns on Kitchen undercabinet leds that match the House Mode         
-     _Dim Down Button_  ... Turns off Kitchen undercabinet leds
-     _Off Button_   .....    Closes Kitchen Blinds
+         On Button        .... Opens Kitchen Blinds                            
+         Dim Up Button    .... Turns on Kitchen undercabinet leds that match the House Mode         
+         Dim Down Button  .... Turns off Kitchen undercabinet leds
+         Off Button       .... Closes Kitchen Blinds
 
 4. **Kids Bathroom**
 
-     _On Button_ ....      Activates Kids shower time (lights will stay on) 
-                           
-     _Dim Up Button_  .... nothing at moment 
-         
-     _Dim Down Button_  ...nothing at moment
-
-     _Off Button_   .....  Turns Off Kids Shower Time
+        On Button         .... Activates Kids shower time (lights will stay on) 
+        Dim Up Button     .... nothing at moment          
+        Dim Down Button   .... nothing at moment
+        Off Button        .... Turns Off Kids Shower Time
 
 ![Battery](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/battery.PNG)
 ![Dimmer Status](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/dimmer_last_update.PNG)

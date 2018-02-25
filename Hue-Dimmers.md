@@ -48,3 +48,13 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
      _Dim Down Button_  ... Turns off Kitchen undercabinet leds
 
      _Off Button_   .....    Closes Kitchen Blinds
+
+4. **Kitchen Counter**
+
+     _On Button_ ....      Activates Kids shower time (lights will stay on) 
+                           
+     _Dim Up Button_  .... nothing at moment 
+         
+     _Dim Down Button_  ...nothing at moment
+
+     _Off Button_   .....  Turns Off Kids Shower Time

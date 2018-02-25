@@ -60,3 +60,4 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
      _Off Button_   .....  Turns Off Kids Shower Time
 
 ![Battery](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/battery.PNG)
+![Dimmer Status](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/dimmer_last_update.PNG)

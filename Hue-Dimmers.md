@@ -42,12 +42,9 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
 
 3. **Kitchen Counter**
 
-     _On Button_ ....      Opens Kitchen Blinds 
-                           
-     _Dim Up Button_  .... Turns on Kitchen undercabinet leds that match the House Mode
-         
+     _On Button_ ....      Opens Kitchen Blinds                            
+     _Dim Up Button_  .... Turns on Kitchen undercabinet leds that match the House Mode         
      _Dim Down Button_  ... Turns off Kitchen undercabinet leds
-
      _Off Button_   .....    Closes Kitchen Blinds
 
 4. **Kids Bathroom**

@@ -7,36 +7,34 @@ Then you can use/abuse a [Template Sensor}(https://home-assistant.io/components/
 
   I have several Hue dimmer switches that are used for varying purposes. 
 
-1. Kitchen Table 
+1. **Kitchen Table**
 
       Turns off/on light
 
-2. Master Bath
+2. **Master Bath**
 
-      **_On Button_** .... Activates a automation_(Mode I will explain House Modes seperate) that runs **Shower Time** 
+     _On Button_ .... Activates a automation_(Mode I will explain House Modes seperate) that runs **Shower Time** 
                            which
-```
-         A. Turns on all lights in Bath
-         B. Turns on a wemo light switch that controls a extractor fan
-         C. Turns on all lights in Master Bedroom
-         D. Closes Blinds in Master Bedroom
-         E. Disables automations that would turn off lights if no motion
-```
 
-     ** _Dim Up Button_**  ... Activates **Getting Dressed**
-```
+          A. Turns on all lights in Bath
+          B. Turns on a wemo light switch that controls a extractor fan
+          C. Turns on all lights in Master Bedroom
+          D. Closes Blinds in Master Bedroom
+          E. Disables automations that would turn off lights if no motion ```
+
+     _Dim Up Button_  ... Activates **Getting Dressed**
+
          A. Closes Blinds
          B. Turns on Master Bedroom Lights
-         C. Turns on Master Bath Lights
-```
-      **_Dim Down Button_**  ... Activates **Preshower Warmup**
-```
+         C. Turns on Master Bath Lights 
+
+     _Dim Down Button_  ... Activates **Preshower Warmup**
+
          A. Runs a automation that activates Broadlink rm pro to turn on a ceramic heater to warm up Master Bedroom and 
             bath prior to shower/bath to preset temp.
-```
-      **_ Off Button_**   ..... Activates Shower Time Off
-```
+
+     _Off Button_   ..... Activates Shower Time Off
+
          A. Opens Blinds
          B. Resets automations so that lights will act on motion again
          C. Turns off Bathroom Lights
-```

@@ -49,7 +49,7 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
 
      _Off Button_   .....    Closes Kitchen Blinds
 
-4. **Kitchen Counter**
+4. **Kids Bathroom**
 
      _On Button_ ....      Activates Kids shower time (lights will stay on) 
                            

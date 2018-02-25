@@ -30,8 +30,8 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
 
      _Dim Down Button_  ... Activates **Preshower Warmup**
 
-         A. Runs a automation that activates Broadlink rm pro to turn on a ceramic heater to warm up Master Bedroom and 
-            bath prior to shower/bath to preset temp.
+         A. Runs a automation that activates Broadlink rm pro to turn on a ceramic heater 
+            to warm up Master Bedroom and bath prior to shower/bath to preset temp.
 
      _Off Button_   ..... Activates **Shower Time Off**
 

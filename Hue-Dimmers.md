@@ -58,3 +58,5 @@ Then you can use/abuse a [Template Sensor](https://home-assistant.io/components/
      _Dim Down Button_  ...nothing at moment
 
      _Off Button_   .....  Turns Off Kids Shower Time
+
+![Battery](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/battery.PNG)

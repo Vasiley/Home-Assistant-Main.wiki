@@ -1,4 +1,5 @@
 _**Hue Dimmer Switches**_
+![Hue Dimmers](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/Hue%20Dimmers.PNG)
 
   These can added to your home assistant by using the [Rest Sensor](https://home-assistant.io/components/sensor.rest/).
 The Resource would be your hueip/api/userid/sensor# from the hue.

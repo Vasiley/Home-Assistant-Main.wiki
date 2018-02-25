@@ -20,7 +20,7 @@ Then you can use/abuse a [Template Sensor}(https://home-assistant.io/components/
           B. Turns on a wemo light switch that controls a extractor fan
           C. Turns on all lights in Master Bedroom
           D. Closes Blinds in Master Bedroom
-          E. Disables automations that would turn off lights if no motion ```
+          E. Disables automations that would turn off lights if no motion 
 
      _Dim Up Button_  ... Activates **Getting Dressed**
 

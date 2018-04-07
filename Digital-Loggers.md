@@ -1,0 +1,1 @@
+Digital Loggers is a 8 switch relay board that is controllable thru HomeAssisantant

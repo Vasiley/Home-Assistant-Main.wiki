@@ -8,7 +8,7 @@
 ### **Switches**
 * [Hue Dimmers](https://github.com/Vasiley/Home-Assistant-Main/wiki/Hue-Dimmers)
 * [Wemo](https://github.com/Vasiley/Home-Assistant-Main/wiki/Wemo-Wifi-Switches)
-* [Digital Loggers Web Switch](https://github.com/Vasiley/Home-Assistant-Main/wiki/Wemo-Wifi-Switches)
+* [Digital Loggers Web Switch](https://github.com/Vasiley/Home-Assistant-Main/wiki/Digital-Loggers)
 
 
  

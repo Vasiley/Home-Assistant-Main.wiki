@@ -15,6 +15,12 @@ I have a wemo insight that monitors power which allows me to [automate](https://
 ![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/washer_main_view.PNG)
 ![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/washer_room_view.png)
 
+At last i use wemo light switches to control the humidity fans in the bathrooms. They are turned on (along with lights) with a routine from the Hue Dimmers, Alexa or even HaDashwallpanels.
+
+![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/bathroom_fan.PNG)
+![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/wemo_humidity_fan.PNG)
+
+
 
 
 

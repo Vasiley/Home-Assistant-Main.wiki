@@ -10,7 +10,7 @@ For example I have powered speakers in the bedroom that are hooked up to a mixer
 
 I also have several other minis that reboot cameras network devices which is great to not have to go unplug things.
 
-I have a wemo insight that monitors power which allows me to automate the washer. The house will announce when the clothes are finished washing.
+I have a wemo insight that monitors power which allows me to [automate](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/laundry_room_washing_machine.yaml) the washer. The house will announce when the clothes are finished washing.
 
 ![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/washer_main_view.PNG)
 ![Switches](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/washer_room_view.png)

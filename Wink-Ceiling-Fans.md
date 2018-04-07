@@ -10,4 +10,5 @@ I have to no longer mess with the fan speeds and etc.
 P.S. I added a a switch to turn the [automations](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/wink_fan.yaml) off for living room fan.. When wife gets cold.
 
 ![Climate](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/wink_fan_view.PNG)
+![Climate](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/wink_fan_detail.PNG)
 

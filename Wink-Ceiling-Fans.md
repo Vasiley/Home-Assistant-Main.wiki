@@ -1,0 +1,1 @@
+This has been one (automated blinds prolly first) of the greatest additions to my home and home automations. 

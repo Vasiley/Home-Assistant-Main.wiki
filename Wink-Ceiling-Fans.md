@@ -9,6 +9,5 @@ My Bedroom fan is off during the day and comes on high when we go to bed.
 I have to no longer mess with the fan speeds and etc. 
 P.S. I added a a switch to turn the [automations](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/wink_fan.yaml) off for living room fan.. When wife gets cold.
 
-![Climate](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/winkhub_2.PNG)
 ![Climate](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/wink_fan_view.PNG)
 

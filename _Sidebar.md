@@ -7,5 +7,7 @@
 * [Motion Sensors](https://github.com/Vasiley/Home-Assistant-Main/wiki/Motion-Sensors)
 ### **Switches**
 * [Hue Dimmers](https://github.com/Vasiley/Home-Assistant-Main/wiki/Hue-Dimmers)
+* [Wemo](https://github.com/Vasiley/Home-Assistant-Main/wiki/Hue-Dimmers)
+
 
  

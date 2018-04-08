@@ -4,7 +4,9 @@ My design is by far not new. Basically it is faily simple I used [ESPEASY](https
 Code for Home Assistant [Here](https://github.com/Vasiley/Home-Assistant-Main/blob/master/packages/blinds.yaml)
 
   Basically I use by blinds in conjunction with my home modes. They are half open in the morning, fully open middle of the day, half open in evening mode, and closed while we are sleeping. I dont have to do anything they listen for those triggers.
+
 They also close when the you are in bedroom getting dressed and taking a shower.
+
 They also monitor temperature outside and close if its too hot outside. 
 
 Video of them in [action](https://photos.app.goo.gl/3qHjyK6Bg045EIUm2)

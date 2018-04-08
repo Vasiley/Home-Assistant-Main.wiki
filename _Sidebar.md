@@ -13,6 +13,8 @@
 ### **Climate**
 * [Ecobee3](https://github.com/Vasiley/Home-Assistant-Main/wiki/Ecobee3)
 * [Wink Ceiling Fans](https://github.com/Vasiley/Home-Assistant-Main/wiki/Wink-Ceiling-Fans)
+* [DIY Automated Blinds](https://github.com/Vasiley/Home-Assistant-Main/wiki/DIY Blinds)
+
 
 
 

@@ -8,3 +8,6 @@ They also close when the you are in bedroom getting dressed and taking a shower.
 
 Video of them in [action](https://photos.app.goo.gl/3qHjyK6Bg045EIUm2)
 
+![blinds](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/blinds_view.PNG)
+
+

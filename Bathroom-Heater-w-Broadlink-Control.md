@@ -7,5 +7,5 @@ Thanks to VpnMaster with his custom component for [Broadlink](https://github.com
 ![FrontEnd View Small](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/bathroom_heater_collapsed.PNG)
 ![FrontEnd View Expanded](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/bathroom_heater_expanded.PNG)
 ![Broadlink](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/broadlink_pro.PNG)
-![Heater](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/lasko heater.PNG)
+![Heater](https://github.com/Vasiley/Home-Assistant-Main/blob/master/home_assistant_main_screenshots/lasko_heater.PNG)
  

@@ -14,7 +14,7 @@
 * [Ecobee3](https://github.com/Vasiley/Home-Assistant-Main/wiki/Ecobee3)
 * [Wink Ceiling Fans](https://github.com/Vasiley/Home-Assistant-Main/wiki/Wink-Ceiling-Fans)
 * [DIY Automated Blinds](https://github.com/Vasiley/Home-Assistant-Main/wiki/DIY-Blinds)
-* [Heater/ShowerTime w/Braodlink](https://github.com/Vasiley/Home-Assistant-Main/wiki/DIY-Blinds)
+* [Heater/ShowerTime w/Braodlink](https://github.com/Vasiley/Home-Assistant-Main/wiki/Bathroom-Heater-w-Broadlink-Control)
 
 
 
